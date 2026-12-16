@@ -1,0 +1,5 @@
+Nov 14 08:20:01 web-srv-01 sshd[4412]: Failed password for invalid user admin from 185.220.101.42 port 51234 ssh2
+Nov 14 08:20:04 web-srv-01 sshd[4412]: Failed password for invalid user admin from 185.220.101.42 port 51234 ssh2
+Nov 14 08:21:15 web-srv-01 sshd[4489]: Accepted publickey for www-data from 185.220.101.42 port 51402 ssh2
+Nov 14 08:22:30 web-srv-01 sudo: www-data : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Nov 14 08:24:12 web-srv-01 crontab[4510]: (www-data) REPLACE (www-data)
